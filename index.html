@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小小身軀，大大夢想！瑀澄的「微型小雞」增大手術募款計畫</title>
+    <style>
+        :root {
+            --primary-color: #FFA500;
+            --secondary-color: #FFD700;
+            --background-color: #FFFDF0;
+            --text-color: #4A4A4A;
+            --accent-color: #FF6B6B;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, "Microsoft JhengHei";
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            font-weight: bold;
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        .chick-avatar {
+            width: 150px;
+            height: 150px;
+            background-color: var(--secondary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            margin: 0 auto 1.5rem auto;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        blockquote {
+            background: #FFF9E6;
+            border-left: 5px solid var(--primary-color);
+            margin: 1.5rem 0;
+            padding: 1rem;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* 進度條 */
+        .progress-container {
+            margin: 2rem 0;
+        }
+        .progress-bar-bg {
+            background: #E0E0E0;
+            border-radius: 10px;
+            height: 24px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .progress-bar {
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            height: 100%;
+            width: 35%; /* 目前募款進度百分比 */
+            text-align: right;
+            padding-right: 10px;
+            color: white;
+            font-weight: bold;
+            font-size: 0.9rem;
+            line-height: 24px;
+            box-sizing: border-box;
+        }
+
+        /* 表格樣式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        th, td {
+            border: 1px solid #E0E0E0;
+            padding: 0.75rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary-color);
+            color: #4A4A4A;
+        }
+
+        tr:nth-child(even) {
+            background-color: #FFFFA;
+        }
+
+        /* 回饋方案卡片 */
+        .reward-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .reward-card {
+            border: 2px solid #F0F0F0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+
+        .reward-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+            background-color: #FFFDF5;
+        }
+
+        .reward-price {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 0.75rem;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: background 0.2s;
+            text-decoration: none;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .btn:hover {
+            background: #FF4F4F;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🐣 小小身軀，大大夢想！</h1>
+        <h2>瑀澄的「微型小雞」增大手術募款計畫</h2>
+        <p>拒絕當一輩子的雞米花！助牠一臂之力變身大巨雞！</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="story">
+            <div class="chick-avatar">🐤</div>
+            <h2>故事緣起：遇見世界上最小的雞</h2>
+            <blockquote>
+                「自從養了這隻小雞，我每天都要用放大鏡才找得到牠。牠不是不長大，只是罹患了罕見的『先天性極度迷你症』...」—— 瑀澄
+            </blockquote>
+            <p>瑀澄的寵物小雞因為特殊疾病，體型始終維持在「微縮狀態」。雖然外表極度可愛，但過小的體型讓牠在生活中面臨重重考驗：常常差點被電風扇吹走、吃個小米像在搬磚、甚至無法與隔壁的正常小雞社交。</p>
+            <p>為了讓小雞能過上正常的「大雞」生活，瑀澄諮詢了頂尖的獸醫團隊，決定進行量身打造的<strong>「細胞激活與骨骼重塑增大手術」</strong>。這是一項高難度、高成本的現代寵物醫學奇蹟，旨在幫助小雞安全、健康地長大。</p>
+        </section>
+
+        <section id="progress">
+            <h2>目前募款進度</h2>
+            <div class="progress-container">
+                <div class="progress-bar-bg">
+                    <div class="progress-bar">35%</div>
+                </div>
+            </div>
+            <p style="text-align: center; font-weight: bold;">目前已募集：NT$ 35,000 / 目標金額：NT$ 100,000</p>
+        </section>
+
+        <section id="goals">
+            <h2>資金用途明細</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>資金用途項目</th>
+                        <th>預估金額 (NT$)</th>
+                        <th>備註說明</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>精密增大手術費</strong></td>
+                        <td>$50,000</td>
+                        <td>包含安全麻醉、手術室使用費及主治獸醫手術費。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>術後特製巨型飼料</strong></td>
+                        <td>$20,000</td>
+                        <td>富含高效生長因子的特製配方，幫助鞏固手術效果。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>加大型豪華雞舍</strong></td>
+                        <td>$15,000</td>
+                        <td>為手術後體型變大的小雞，打造全新的舒適生活空間。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>術後復健與追蹤</strong></td>
+                        <td>$15,000</td>
+                        <td>包含每週的體型測量、骨骼密度檢查與心理輔導。</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="rewards">
+            <h2>🎁 贊助回饋方案</h2>
+            <div class="reward-grid">
+                <div class="reward-card">
+                    <h3>【精神支持方案】</h3>
+                    <div class="reward-price">NT$ 100</div>
+                    <p>獲得小雞專屬電子感謝卡（附小雞親筆腳印章）。</p>
+                    <button class="btn" onclick="alert('感謝您的愛心！轉導至支付頁面...')">點我贊助</button>
+                </div>
+                <div class="reward-card">
+                    <h3>【尺寸見證方案】</h3>
+                    <div class="reward-price">NT$ 500</div>
+                    <p>獲得「手術前後對比照」限定明信片一套。</p>
+                    <button class="btn" onclick="alert('感謝您的愛心！轉導至支付頁面...')">點我贊助</button>
+                </div>
+                <div class="reward-card">
+                    <h3>【VIP 摸雞方案】</h3>
+                    <div class="reward-price">NT$ 2,000</div>
+                    <p>手術成功後，優先獲得「與大巨雞親密互動/餵食 10 分鐘」的珍貴機會！</p>
+                    <button class="btn" onclick="alert('感謝您的愛心！轉導至支付頁面...')">點我贊助</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 瑀澄的小雞守護戰隊. All Rights Reserved. 本專案純屬娛樂創意。</p>
+    </footer>
+
+</body>
+</html>
